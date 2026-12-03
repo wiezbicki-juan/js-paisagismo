@@ -146,4 +146,9 @@
       window.open(linkWhats(linhas.join("\n")), "_blank", "noopener");
     });
   }
+
+  // ===== Vídeos: respeitar quem prefere menos movimento =====
+  if (window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    document.querySelectorAll("video[autoplay]").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); v.controls = true; });
+  }
 })();

@@ -8,7 +8,7 @@ A Netlify publica automaticamente o branch `claude/determined-mccarthy-52hjzl` a
 |---|---|
 | `index.html` | Início: abertura com projetos em sequência, escritório, projetos selecionados, abordagem, 3D, serviços, parceria com arquitetos |
 | `projetos.html` | Portfólio com filtros (fachadas, lazer, corredores, executados, 3D) |
-| `projeto-*.html` | Uma página por projeto: ficha técnica, conceito, espécies, galeria e próximo projeto |
+| `projeto-*.html` | Uma página por projeto: ficha técnica, conceito, espécies, galeria e próximo projeto. `projeto-residencia-itatiba.html` mostra as pranchas reais de paisagismo, irrigação e iluminação |
 | `escritorio.html` | A paisagista, filosofia, trajetória e região de atendimento |
 | `servicos.html` | Paisagismo, irrigação e luminotécnico (uma seção cada), execução e cuidado, etapas e perguntas frequentes |
 | `contato.html` | Canais e formulário de briefing (abre o WhatsApp com as respostas organizadas) |
@@ -17,7 +17,8 @@ A Netlify publica automaticamente o branch `claude/determined-mccarthy-52hjzl` a
 - `css/site.css` — estilos de todas as páginas (cores e fontes no topo do arquivo).
 - `js/site.js` — menu, animações, abertura em sequência, filtros, galeria ampliada e formulário.
   **Número do WhatsApp:** `WHATSAPP_NUMERO` no topo deste arquivo (vale para o site inteiro).
-- `img/` — fotos dos projetos, logo e `og.jpg` (prévia do link no WhatsApp/redes); `img/detalhes/` — recortes de detalhe; `img/servicos/` — imagens de paisagismo, irrigação e luminotécnico.
+- `img/` — fotos dos projetos, logo e `og.jpg` (prévia do link no WhatsApp/redes); `img/detalhes/` — recortes de detalhe; `img/servicos/` — imagens de paisagismo, irrigação e luminotécnico; `img/projetos/itatiba/` — recortes das pranchas (nome do cliente, endereço e rua removidos).
+- `video/` — vídeo de bastidores da implantação (sem áudio), usado em `servicos.html`.
 - O cabeçalho e o rodapé se repetem em cada página: ao mudar um item do menu, mudar em todas.
 
 ## Conteúdo provisório (trocar quando houver a informação real)
